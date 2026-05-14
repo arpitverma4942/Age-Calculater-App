@@ -1,0 +1,127 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Segoe UI", sans-serif;
+}
+
+body {
+  min-height: 100vh;
+
+  display: flex;
+  justify-content: center;
+  align-items: center;
+
+  padding: 20px;
+
+  /* BEAUTIFUL BACKGROUND */
+  background:
+    linear-gradient(rgba(0,0,0,0.6), rgba(0,0,0,0.7)),
+    url("https://images.unsplash.com/photo-1529655683826-aba9b3e77383?q=80&w=1400&auto=format&fit=crop");
+
+  background-size: cover;
+  background-position: center;
+}
+
+/* WRAPPER */
+.wrapper {
+  width: 100%;
+  display: flex;
+  justify-content: center;
+}
+
+/* CARD */
+.card-box {
+  width: 100%;
+  max-width: 420px;
+
+  padding: 25px;
+
+  border-radius: 20px;
+
+  background: rgba(255,255,255,0.12);
+  backdrop-filter: blur(15px);
+
+  box-shadow: 0 10px 30px rgba(0,0,0,0.4);
+
+  color: white;
+
+  text-align: center;
+}
+
+/* TITLE */
+.card-box h2 {
+  margin-bottom: 20px;
+  color: #bfff00;
+}
+
+/* LABEL */
+label {
+  display: block;
+  text-align: left;
+  margin-top: 10px;
+  font-size: 14px;
+  opacity: 0.9;
+}
+
+/* INPUT */
+input[type="date"] {
+  width: 100%;
+  padding: 12px;
+
+  margin-top: 5px;
+  margin-bottom: 10px;
+
+  border: none;
+  outline: none;
+
+  border-radius: 12px;
+
+  font-size: 15px;
+}
+
+/* BUTTON */
+#calc {
+  width: 100%;
+  padding: 12px;
+
+  margin-top: 10px;
+
+  border: none;
+  border-radius: 12px;
+
+  background: #bfff00;
+  color: black;
+
+  font-weight: bold;
+
+  cursor: pointer;
+
+  transition: 0.3s;
+}
+
+#calc:hover {
+  transform: scale(1.05);
+}
+
+/* RESULT */
+#result {
+  margin-top: 15px;
+
+  font-size: 18px;
+  font-weight: 600;
+
+  color: white;
+}
+
+/* RESPONSIVE */
+@media (max-width: 480px) {
+
+  .card-box {
+    padding: 20px;
+  }
+
+  #calc {
+    font-size: 16px;
+  }
+}
